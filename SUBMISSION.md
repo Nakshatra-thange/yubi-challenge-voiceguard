@@ -1,8 +1,8 @@
 # Submission Header: Problem 4 – AI Voice Agent Safety & Invariant Verification
 
-**Candidate Name:** [Your Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
-**GitHub Repository Link:** [https://github.com/your-handle/yubi-challenge-voiceguard]
+**Candidate Name:** Nakshatra Thange
+**Institution & Roll Identifier:** VIT Bhopal | 23BCE11194
+**GitHub Repository Link:** [https://github.com/Nakshatra-Thange/yubi-challenge-voiceguard]
 **Target Commit Hash:** [commit SHA]
 
 ## 1. Problem Definition
