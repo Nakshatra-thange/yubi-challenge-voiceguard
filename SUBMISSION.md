@@ -3,7 +3,7 @@
 **Candidate Name:** Nakshatra Thange
 **Institution & Roll Identifier:** VIT Bhopal | 23BCE11194
 **GitHub Repository Link:** [https://github.com/Nakshatra-Thange/yubi-challenge-voiceguard]
-**Target Commit Hash:** [commit SHA]
+**Target Commit Hash:** d68e290
 
 ## 1. Problem Definition
 
